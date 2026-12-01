@@ -1,0 +1,6 @@
+DVE. Plan de implementación para revisión del equipo.
+La versión 0.2.0 implementa en Express la validación de ofertas de demostración. El listado usa almacenamiento del navegador. Consultar README.md para reproducirla.
+Separar la vista de demostración de la captura del piloto. Usar códigos, sin contactos reales en la demostración.
+Probar antes de abrir el piloto: envío completo, rechazo por falta de hora de cierre, persistencia al recargar, retirada de una oferta, respaldo y acceso desde otra sesión.
+Documentar la revisión del despliegue con la URL, versión y capturas fechadas. Antes del piloto, definir acceso, persistencia compartida o captura manual controlada y respaldo.
+URL y versión publicada: pendientes de confirmar.
